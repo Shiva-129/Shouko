@@ -6,15 +6,15 @@
 
 <p align="center">
   <strong>Unleash true OS-level agency. Give any AI agent the eyes, hands, and brain to control your entire computer.</strong><br>
-  <em>55 Native MCP Tools • Cross-Platform • Vision Optional • Canvas Art & Human Mouse Mimicry</em>
+  <em>63 Native MCP Tools • Cross-Platform • Vision Optional • Canvas Art & Human Mouse Mimicry</em>
 </p>
 
 <p align="center">
-  <a href="https://modelcontextprotocol.io"><img src="https://img.shields.io/badge/MCP-Native_55_Tools-8A2BE2?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IndoaXRlIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PHBhdGggZD0iTTEyIDJMMiA3bDEwIDUgMTAtNS0xMC01eiIvPjxwYXRoIGQ9Ik0yIDE3bDEwIDUgMTAtNSIvPjxwYXRoIGQ9Ik0yIDEybDEwIDUgMTAtNSIvPjwvc3ZnPg==" alt="MCP Native"></a>
+  <a href="https://modelcontextprotocol.io"><img src="https://img.shields.io/badge/MCP-Native_63_Tools-8A2BE2?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IndoaXRlIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PHBhdGggZD0iTTEyIDJMMiA3bDEwIDUgMTAtNS0xMC01eiIvPjxwYXRoIGQ9Ik0yIDE3bDEwIDUgMTAtNSIvPjxwYXRoIGQ9Ik0yIDEybDEwIDUgMTAtNSIvPjwvc3ZnPg==" alt="MCP Native"></a>
   <a href="https://www.python.org/downloads/"><img src="https://img.shields.io/badge/python-3.10+-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python 3.10+"></a>
-  <a href="https://github.com/shouko-ai/shouko/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-green?style=for-the-badge" alt="License: MIT"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-green?style=for-the-badge" alt="License: MIT"></a>
   <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/version-1.0.0-ff69b4?style=for-the-badge" alt="Version"></a>
-  <a href="https://github.com/shouko-ai/shouko/stargazers"><img src="https://img.shields.io/github/stars/shouko-ai/shouko?style=for-the-badge&color=yellow" alt="Stars"></a>
+  <a href="https://github.com/Shiva-129/Shouko/stargazers"><img src="https://img.shields.io/github/stars/Shiva-129/Shouko?style=for-the-badge&color=yellow" alt="Stars"></a>
 </p>
 
 <p align="center">
@@ -22,7 +22,7 @@
   <a href="#-what-makes-shouko-different">Why Shouko?</a> •
   <a href="#-superpowers">Superpowers</a> •
   <a href="#-quick-start">Quick Start</a> •
-  <a href="#-55-mcp-tools">55 MCP Tools</a> •
+  <a href="#-63-mcp-tools">63 MCP Tools</a> •
   <a href="#-agent-integrations">Integrations</a> •
   <a href="AGENTS.md">Agent Prompting</a>
 </p>
@@ -41,14 +41,14 @@
       <code>paint_preset(shape="rose")</code>
     </td>
     <td width="50%">
-      <h3>🎮 AI Plays Desktop Games</h3>
+      <h3>🎮 AI Plays Desktop Games (Soon)</h3>
       <p>From Minesweeper and Solitaire to retro games, Shouko combines high-speed UI text maps, OCR, and vision fallback to read screen state and click with millisecond precision.</p>
       <code>smart_click(target="Unrevealed Cell")</code>
     </td>
   </tr>
   <tr>
     <td width="50%">
-      <h3>📊 Web Data directly to Excel</h3>
+      <h3>📊 Web Data directly to Excel (Soon)</h3>
       <p>Bridge the gap between browser DOM and native apps! Shouko scrapes live web dashboards via CDP and types structured tables right into Microsoft Excel or Google Sheets.</p>
       <code>execute_actions(workflow="web_to_excel")</code>
     </td>
@@ -109,8 +109,8 @@ Get Shouko running as an MCP server in under 60 seconds:
 
 ```bash
 # 1. Clone & install editable
-git clone https://github.com/shouko-ai/shouko.git
-cd shouko
+git clone https://github.com/Shiva-129/Shouko.git
+cd Shouko
 pip install -e .
 
 # 2. Test CLI MCP launcher (stdio mode)
@@ -122,9 +122,9 @@ python -m shouko
 
 ---
 
-## 🔌 55 MCP Tools Overview
+## 🔌 63 MCP Tools Overview
 
-When an AI agent connects to Shouko, it gains instant access to **55 powerful native tools**:
+When an AI agent connects to Shouko, it gains instant access to **63 powerful native tools**:
 
 ### 🎯 Vision & Screen Understanding (14 Tools)
 - `get_screen_info` / `get_screen_info_enhanced`: Structured accessibility text map of all screen elements.
@@ -154,14 +154,16 @@ When an AI agent connects to Shouko, it gains instant access to **55 powerful na
 - `paint_preset`: Draw preset vector art (roses, peacocks, mountains, galaxies).
 - `paint_image`: Convert image contours to mouse strokes in MS Paint or drawing apps.
 
-### 💾 Workflow Memory & Planning (10 Tools)
+### 💾 Workflow Memory & Planning (11 Tools)
 - `shouko_planner`: Mandatory safety & tool execution sequence planning tool.
 - `create_workflow`, `list_workflows`, `get_workflow`, `delete_workflow`, `run_workflow`: Persistent workflow lifecycle management.
-- `remember_action`, `query_knowledge`, `recall_related_apps`, `memory_summary`: Semantic agent memory graph.
+- `remember_action`, `query_knowledge`, `recall_related_apps`, `memory_summary`, `app_action_history`: Semantic agent memory graph.
 
-### 🖥️ System & Clipboard Utilities (3 Tools)
+### 🖥️ System & Clipboard Utilities (10 Tools)
 - `get_system_info`, `list_processes`: CPU/RAM and active process metrics.
 - `clipboard_read`, `clipboard_write`: System clipboard control.
+- `get_action_history`, `verify_action`: Action execution logging & screen change verification.
+- `start_task`, `get_task_status`, `cancel_task`, `list_tasks`: Background task execution manager.
 
 ---
 
@@ -207,7 +209,7 @@ Add to your `mcpServers` JSON config (`mcp.json` or `claude_desktop_config.json`
 │                  stdio  │  SSE  │  HTTP                        │
 ├────────────────────────────────────────────────────────────────┤
 │                     Shouko MCP Server                          │
-│     55 Native Tools │ Screen Resources │ Workflow Engine       │
+│     63 Native Tools │ Screen Resources │ Workflow Engine       │
 ├────────────────────────────────────────────────────────────────┤
 │                     Shouko Core Engine                         │
 │  Accessibility Tree │ Text Map │ OCR Engine │ VLM Grid Encoder │
@@ -219,7 +221,7 @@ Add to your `mcpServers` JSON config (`mcp.json` or `claude_desktop_config.json`
 
 ## 🧪 Testing & Verification
 
-Run the full pytest suite to verify all 55 tools and core engines:
+Run the full pytest suite to verify all 63 tools and core engines:
 
 ```bash
 # Install test dependencies
@@ -235,7 +237,7 @@ pytest tests/ -v
 
 Contributions are what make the open-source AI community such an incredible place to learn, inspire, and create.
 - Read our [CONTRIBUTING.md](CONTRIBUTING.md) to get started.
-- Report issues or request tools on [GitHub Issues](https://github.com/shouko-ai/shouko/issues).
+- Report issues or request tools on [GitHub Issues](https://github.com/Shiva-129/Shouko/issues).
 
 ---
 
