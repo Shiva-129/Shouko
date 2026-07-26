@@ -1,0 +1,5 @@
+# Shouko
+
+Use MCP tools (`mcp_shouko_*`) directly — do NOT write separate Python scripts wrapping Shouko.
+Shouko has workflow memory: create_workflow, list_workflows, get_workflow, delete_workflow, run_workflow.
+See AGENTS.md for the full guide.

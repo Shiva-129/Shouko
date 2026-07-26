@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "shouko": {
+      "command": "C:\\Users\\shiva\\Downloads\\shouko\\.venv\\Scripts\\python.exe",
+      "args": [
+        "-m",
+        "shouko.mcp"
+      ],
+      "env": {}
+    }
+  }
+}
