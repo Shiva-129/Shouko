@@ -14,7 +14,7 @@ pyyaml>=6.0
 python-dotenv>=1.0
 scikit-image>=0.21
 mcp[cli]>=1.0
-psutil>=5.9.0
+psutil>=7.2.2
 torch; sys_platform == 'win32'
 pydantic>=2.0
 
