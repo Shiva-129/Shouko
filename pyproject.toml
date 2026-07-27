@@ -39,7 +39,7 @@ dependencies = [
     "pynput>=1.7",
     "pywinauto>=0.6.8 ; sys_platform == 'win32'",
     "pywinctl>=0.0.55",
-    "easyocr>=1.7",
+    "easyocr>=1.7.2",
     "pyyaml>=6.0",
     "python-dotenv>=1.0",
     "scikit-image>=0.21",
