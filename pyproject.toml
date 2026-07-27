@@ -40,7 +40,7 @@ dependencies = [
     "pywinauto>=0.6.8 ; sys_platform == 'win32'",
     "pywinctl>=0.0.55",
     "easyocr>=1.7",
-    "pyyaml>=6.0",
+    "pyyaml>=6.0.3",
     "python-dotenv>=1.0",
     "scikit-image>=0.21",
     "mcp[cli]>=1.0",
